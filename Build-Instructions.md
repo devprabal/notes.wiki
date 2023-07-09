@@ -1,5 +1,3 @@
-# Build Instructions
-
 ## Dependencies
 
 - You will need binary for `lowdown`. [Build from here.](https://github.com/kristapsdz/lowdown)  
